@@ -1,1 +1,4 @@
-![](http://i.imgur.com/MxIk8t9.jpg)![](http://i.imgur.com/ktRmUXi.jpg)![](http://i.imgur.com/pOF7rJ2.jpg)Welcome to the Discord-Themes wiki!
+![](http://i.imgur.com/MxIk8t9.jpg)![](http://i.imgur.com/ktRmUXi.jpg)![](http://i.imgur.com/pOF7rJ2.jpg)
+![](https://i.imgur.com/mvDNK7b.png) ![](https://i.imgur.com/4F9tofP.jpg) ![](https://i.imgur.com/1y6ybwx.png)
+
+Welcome to the Discord-Themes wiki!
